@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Amit Dinkar — Aerospace, AI, and systems</title>
+<desc id="desc">A navy engineering portfolio banner with an orbital path and connected nodes.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#152b3b"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-opacity=".06"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+<rect x="48" y="48" width="46" height="4" rx="2" fill="url(#accent)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="48" y="83" fill="#5eead4" font-size="13" letter-spacing="3">AEROSPACE / AI / SYSTEMS</text>
+<text x="44" y="152" fill="#f8fafc" font-size="60" font-weight="700" letter-spacing="-1.5">Amit Dinkar</text>
+<text x="48" y="194" fill="#cbd5e1" font-size="21">From engineering questions to working software.</text>
+<text x="48" y="252" fill="#94a3b8" font-size="14" letter-spacing="1">IIT KHARAGPUR  ·  ENGINEERING PORTFOLIO</text>
+</g>
+<g transform="translate(975 148)" fill="none">
+<circle r="88" stroke="#60a5fa" stroke-opacity=".16"/>
+<circle r="119" stroke="#60a5fa" stroke-opacity=".1" stroke-dasharray="3 9"/>
+<ellipse rx="143" ry="47" transform="rotate(-28)" stroke="#5eead4" stroke-opacity=".55" stroke-width="1.5"/>
+<ellipse rx="113" ry="57" transform="rotate(43)" stroke="#60a5fa" stroke-opacity=".45" stroke-width="1.5"/>
+<path d="M-63 22 -18 -28 43 -14 77 43 8 59 -63 22 -18 -28 8 59 43 -14" stroke="#94a3b8" stroke-opacity=".4"/>
+<g fill="#5eead4"><circle cx="-63" cy="22" r="4"/><circle cx="-18" cy="-28" r="5"/><circle cx="43" cy="-14" r="4"/><circle cx="8" cy="59" r="4"/></g>
+<circle cx="77" cy="43" r="4" fill="#60a5fa"/>
+<circle cx="123" cy="-68" r="6" fill="#5eead4"/>
+<circle cx="123" cy="-68" r="12" stroke="#5eead4" stroke-opacity=".25"/>
+<circle cx="-77" cy="-77" r="4" fill="#60a5fa"/>
+</g>
+<rect x="0" y="295" width="1200" height="5" fill="url(#accent)"/>
+</svg>
